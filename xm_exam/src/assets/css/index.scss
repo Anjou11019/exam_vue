@@ -1,0 +1,7 @@
+@forward 'element-plus/theme-chalk/src/common/var.scss' with ($colors: ('primary': ('base': #2c82ff, ),
+        'success': ('base': #21bf00, ),
+        'warning': ('base': #ffad00, ),
+        'danger': ('base': #e52f2f, ),
+        'info' : ('base': #8055ff, ),
+    ));
+// login背景色f0e9db signIn背景色f1f2e5 登录界面字体颜色统一003152
